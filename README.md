@@ -1,5 +1,13 @@
 # ExaPro
 
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="ExaPro — Software analysis &amp; technical documentation" />
+</p>
+
+<p align="center">
+  <a href="#strict-technology-stack-compliance-audit">Strict Technology Stack Compliance Audit</a> &nbsp;·&nbsp; <a href="#key-capabilities--workflow">Key Capabilities &amp; Workflow</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#setup-and-execution">Setup and Execution</a>
+</p>
+
 **AI-powered software project analysis and technical documentation.**
 
 **ExaPro** is an automated technical evaluation and project documentation generator built for developers, students, and engineering teams. It inspects software projects submitted as **ZIP archives** or public **GitHub repositories**, analyzes their technology stacks, source components, routes, and database schemas, synthesizes an evidence-based **Architecture Diagram**, and compiles a downloadable **DOCX technical documentation report**.
