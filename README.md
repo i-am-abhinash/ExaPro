@@ -1,12 +1,14 @@
-# Exapro — AI-Powered Software Project Documentation Generator
+# ExaPro
 
-**Exapro** is an automated technical evaluation and project documentation generator built for developers, students, and engineering teams. It inspects software projects submitted as **ZIP archives** or public **GitHub repositories**, analyzes their technology stacks, source components, routes, and database schemas, synthesizes an evidence-based **Architecture Diagram**, and compiles a downloadable **DOCX technical documentation report**.
+**AI-powered software project analysis and technical documentation.**
+
+**ExaPro** is an automated technical evaluation and project documentation generator built for developers, students, and engineering teams. It inspects software projects submitted as **ZIP archives** or public **GitHub repositories**, analyzes their technology stacks, source components, routes, and database schemas, synthesizes an evidence-based **Architecture Diagram**, and compiles a downloadable **DOCX technical documentation report**.
 
 ---
 
-## 1. Strict Technology Stack Compliance Audit
+## Strict Technology Stack Compliance Audit
 
-Exapro strictly adheres to the mandated technology stack specifications:
+ExaPro strictly adheres to the mandated technology stack specifications:
 
 | Component | Specified Requirement | Actual Implementation | Audit Status |
 | :--- | :--- | :--- | :--- |
@@ -28,7 +30,7 @@ Exapro strictly adheres to the mandated technology stack specifications:
 
 ---
 
-## 2. Key Capabilities & Workflow
+## Key Capabilities & Workflow
 
 1. **Dual Submission Pipeline**:
    - **Upload Project ZIP**: Drag-and-drop file upload with Zip Slip path traversal defenses and decompression size caps.
@@ -62,7 +64,7 @@ Exapro strictly adheres to the mandated technology stack specifications:
 
 ---
 
-## 3. Project Structure
+## Project Structure
 
 ```
 exapro/
@@ -122,12 +124,12 @@ exapro/
 
 ---
 
-## 4. Setup and Execution
+## Setup and Execution
 
 ### Prerequisites
 - **Node.js**: v18+ (tested on Node.js v24)
 - **npm**: v9+
-- *(Optional)* **MongoDB**: Local MongoDB instance (`mongodb://localhost:27017/exapro`) or MongoDB Atlas URI. If omitted, Exapro automatically initializes an embedded MongoDB memory server with zero manual setup.
+- *(Optional)* **MongoDB**: Local MongoDB instance (`mongodb://localhost:27017/exapro`) or MongoDB Atlas URI. If omitted, ExaPro automatically initializes an embedded MongoDB memory server with zero manual setup.
 
 ### 1. Install Dependencies
 From the root directory:
@@ -149,7 +151,7 @@ GEMINI_API_KEY=
 GITHUB_TOKEN=
 ```
 - `MONGODB_URI`: Leave empty for the automatic embedded MongoDB server, or enter your MongoDB connection string.
-- `GEMINI_API_KEY`: *(Optional)* Add your Google Gemini API key. If omitted, Exapro runs in 100% functional deterministic inspection mode.
+- `GEMINI_API_KEY`: *(Optional)* Add your Google Gemini API key. If omitted, ExaPro runs in 100% functional deterministic inspection mode.
 - `GITHUB_TOKEN`: *(Optional)* Add your GitHub personal access token to expand API rate limits.
 
 ### 3. Build & Run
@@ -175,7 +177,7 @@ npm run test:e2e
 
 ---
 
-## 5. Acceptance Criteria Verification
+## Acceptance Criteria Verification
 
 | Acceptance Criterion | Verification Evidence | Result |
 | :--- | :--- | :--- |
